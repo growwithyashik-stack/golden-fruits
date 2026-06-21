@@ -1,0 +1,6 @@
+{
+  "name": "Golden Fruits",
+  "description": "Premium fresh fruit delivery website offering farm-fresh organic, imported, and seasonal fruits and luxury baskets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
